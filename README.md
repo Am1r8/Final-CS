@@ -6,7 +6,7 @@ Mather is here to teach children how fun and enjoyable math can be.
 
 ## How does it work?!
 
-This is a basic game developed using Java that shoots math questions. It is simple to play at first, but as you progress through the stages, it becomes more difficult. There are 16 stages, and as the player progresses, the speed and kind of multiplacation will alter. Mather has six different types of calculations:
+This is a basic game developed using Java that shoots math questions. It is simple to play at first, but as you progress through the stages, it becomes more difficult. There are 16 stages, and as the player progresses, the speed and kind of multiplication will alter. Mather has six different types of calculations:
 
 Multiplication - Big Multiplication - Big Addition - Addition - Subtraction - Division
 
@@ -16,18 +16,18 @@ The player must eliminate the problem before it reaches him and kills him in a m
 ## Screenshots
 Mather:
 
-![Game Screenshot](https://github.com/CoachAlpha/Final-CS/blob/master/Shots/1.png?raw=true)
+![Game Screenshot](Shots/1.png)
 
-![Game Screenshot](https://github.com/CoachAlpha/Final-CS/blob/master/Shots/2.png?raw=true)
+![Game Screenshot](Shots/2.png)
 
-![Game Screenshot](https://github.com/CoachAlpha/Final-CS/blob/master/Shots/3.png?raw=true)
+![Game Screenshot](Shots/3.png)
 ## Documentation
 
-The full documentation is already upload in the link below and you can check it out!
+The full documentation is at the link below.
 
 https://mather.vercel.app/package-summary.html
 
-**This documentation is made will help of javaDoc**
+**This documentation was made with Javadoc**
 ## How can I play this?
 
 It is very easy to play this game, you just need to be good at math!
@@ -49,7 +49,7 @@ https://user-images.githubusercontent.com/68626539/174219634-be43353e-fe6e-4649-
 Clone the project
 
 ```bash
-  git clone {place holder} or click on the "Download Zip" on github!
+  git clone https://github.com/Am1r8/Final-CS
 ```
 
 Go to the project directory
@@ -71,6 +71,4 @@ This project is licensed
 [MIT](https://choosealicense.com/licenses/mit/)
 
 
-## Created by who???!
-
-Created By AlPHA With ❤️
+Amir Soleimanian, 2022
